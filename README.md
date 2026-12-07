@@ -37,11 +37,11 @@ I turn raw oncology study data into **CDISC SDTM** datasets and build the toolin
 ### 📅 Last week
 
 <!-- weekly:start -->
-<sub>Nov 23 – Nov 29, 2026 · refreshed every Monday from GitHub and <a href="https://github.com/hakupao/worklog-public">worklog</a></sub>
+<sub>Nov 30 – Dec 6, 2026 · refreshed every Monday from GitHub and <a href="https://github.com/hakupao/worklog-public">worklog</a></sub>
 
-- 📦 Public commits: [**sdtm-rag**](https://github.com/hakupao/sdtm-rag) · 178, [**sdtm-pedia**](https://github.com/hakupao/sdtm-pedia) · 148, [**glassbox**](https://github.com/hakupao/glassbox) · 25, [**ExchangeAtlas**](https://github.com/hakupao/ExchangeAtlas) · 8, +10 more
-- 🔒 535 contributions in private repos
-- 🤖 101 AI agent sessions (Claude Code 99 · Codex 2) · 240 h of agent time over 7 days
+- 📦 Public commits: [**glassbox**](https://github.com/hakupao/glassbox) · 11, [**sdtm-rag**](https://github.com/hakupao/sdtm-rag) · 4, [**sdtm-pedia**](https://github.com/hakupao/sdtm-pedia) · 1
+- 🔒 340 contributions in private repos
+- 🤖 139 AI agent sessions (antigravity 5 · Claude Code 123 · Codex 11) · 134 h of agent time over 7 days
 <!-- weekly:end -->
 
 ### ▶️ Try it live
