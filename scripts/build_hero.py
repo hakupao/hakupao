@@ -96,7 +96,7 @@ def build(p):
         f'<text x="{kx + 16}" y="{KNOW_Y + 28}" class="mono" font-size="10.5" font-weight="700" letter-spacing=".5" fill="{p["know"]}">KNOWLEDGE LAYER</text>',
         f'<text x="{kx + 140}" y="{KNOW_Y + 28}" class="sans" font-size="13" fill="{p["text"]}">'
         f'<tspan font-weight="700">SDTM Pedia + sdtm-rag</tspan>'
-        f'<tspan fill="{p["muted"]}">  ·  ask in any language, get answers with sources</tspan></text>',
+        f'<tspan fill="{p["muted"]}">  ·  multilingual knowledge base · sourced Q&amp;A</tspan></text>',
         # next-generation engine, drawn as a dashed band under the current pipeline
         f'<rect x="{kx}" y="{NEXT_Y}" width="{kw}" height="46" rx="10" fill="none" stroke="{p["accent"]}" stroke-dasharray="5 4"/>',
         f'<text x="{kx + 16}" y="{NEXT_Y + 28}" class="mono" font-size="10.5" font-weight="700" letter-spacing=".5" fill="{p["accent"]}">NEXT ENGINE</text>',
