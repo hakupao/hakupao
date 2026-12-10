@@ -1,7 +1,7 @@
 <a href="https://bojiang.org">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img width="100%" alt="Bojiang Zhang, Clinical Data Engineer (Oncology). A clinical data pipeline built from my repos: raw EDC exports, then DataForge (prep), SDTS (config), SDTM Mapping System (map), SDTM Spec Forge (spec), ending in SDTM datasets and an M5 package, on top of the SDTM Pedia knowledge layer. Underneath, ETLM, a Rust and Tauri visual ETL engine in progress." src="assets/hero-light.svg">
+    <img width="100%" alt="Bojiang Zhang, Clinical Data Engineer (Oncology). A clinical data pipeline built from my repos: raw EDC exports, then DataForge (prep), SDTS (config), SDTM Mapping System (map), SDTM Spec Forge (spec), ending in SDTM datasets and an M5 package, on top of a knowledge layer: SDTM Pedia, an SDTM knowledge base, and sdtm-rag, which answers questions about it in any language with sources cited. Underneath, ETLM, a Rust and Tauri visual ETL engine in progress." src="assets/hero-light.svg">
   </picture>
 </a>
 
@@ -17,7 +17,7 @@ I turn raw oncology study data into **CDISC SDTM** datasets and build the toolin
 | Config | **SDTS** 🔒 | Web workspace for authoring and versioning SDTM transformation configs, in trial use on a private network · React · FastAPI · SQLite |
 | Map | [**SDTM Mapping System**](https://github.com/hakupao/SDTM-Mapping-System) | One Excel workbook drives a 7-step pipeline to SDTM datasets and an M5 package. Took it over and refactored it to v1.0 (SQLite by default) |
 | Spec | [**SDTM Spec Forge**](https://github.com/hakupao/sdtm-spec-forge) | Rust CLI that writes dataset-spec workbooks against SDTMIG v3.4 and CDISC terminology |
-| Knowledge | [**SDTM Pedia**](https://github.com/hakupao/sdtm-pedia) | 293 Markdown files · 63 domains · 37,939 CDISC terms, plus a RAG + knowledge-graph service · [browse it live](https://sdtm-pedia.pages.dev) |
+| Knowledge | [**SDTM Pedia**](https://github.com/hakupao/sdtm-pedia) + [**sdtm-rag**](https://github.com/hakupao/sdtm-rag) | The CDISC SDTM documents are long, dense and English-only. SDTM Pedia organizes them into a knowledge base (293 Markdown files · 63 domains · 37,939 CDISC terms); sdtm-rag answers questions about it in any language, in the same language, with sources cited · [knowledge base](https://sdtm.bojiangz.com) · [ask a question](https://sdtm.itms.work) |
 
 **Now building: ETLM** 🔒, a configuration-driven visual ETL platform for clinical data. A Rust workspace of 14 crates with a Tauri 2 + React desktop app; data prep, cleaning and terminology mapping work today, SDTM mapping and submission output come next.
 

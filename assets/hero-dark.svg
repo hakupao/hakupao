@@ -53,7 +53,7 @@
 <line x1="719" y1="224" x2="719" y2="270" stroke="#34d399" stroke-width="1.5" stroke-dasharray="2 4" class="pulse"/>
 <rect x="156" y="270" width="632" height="46" rx="10" fill="#0f2a22" stroke="#34d399" stroke-opacity=".6"/>
 <text x="172" y="298" class="mono" font-size="10.5" font-weight="700" letter-spacing=".5" fill="#34d399">KNOWLEDGE LAYER</text>
-<text x="296" y="298" class="sans" font-size="13" fill="#e6edf3"><tspan font-weight="700">SDTM Pedia</tspan><tspan fill="#8b949e">  ·  SDTMIG v3.4 · 63 domains · 37,939 CDISC terms · LLM-ready</tspan></text>
+<text x="296" y="298" class="sans" font-size="13" fill="#e6edf3"><tspan font-weight="700">SDTM Pedia + sdtm-rag</tspan><tspan fill="#8b949e">  ·  ask in any language, get answers with sources</tspan></text>
 <rect x="156" y="330" width="632" height="46" rx="10" fill="none" stroke="#38bdf8" stroke-dasharray="5 4"/>
 <text x="172" y="358" class="mono" font-size="10.5" font-weight="700" letter-spacing=".5" fill="#38bdf8">NEXT ENGINE</text>
 <text x="296" y="358" class="sans" font-size="13" fill="#e6edf3"><tspan font-weight="700">ETLM</tspan><tspan fill="#8b949e">  ·  visual, config-driven ETL desktop app · Rust + Tauri · building</tspan></text>
