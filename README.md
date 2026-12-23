@@ -7,7 +7,7 @@
 
 I turn raw oncology study data into **CDISC SDTM** datasets and build the tooling around that work, with a team of AI coding agents writing most of the code.
 
-**[bojiang.org](https://bojiang.org)** · Open to remote roles, and roles in Japan or Australia
+**[bojiang.org](https://bojiang.org)** · Based in Yokohama · Open to relocation anywhere in Australia · Remote roles
 
 ### 🧬 The clinical data pipeline
 
@@ -17,7 +17,7 @@ I turn raw oncology study data into **CDISC SDTM** datasets and build the toolin
 | Config | **SDTS** 🔒 | Web workspace for authoring and versioning SDTM transformation configs, in trial use on a private network · React · FastAPI · SQLite |
 | Map | [**SDTM Mapping System**](https://github.com/hakupao/SDTM-Mapping-System) | One Excel workbook drives a 7-step pipeline to SDTM datasets and an M5 package. Took it over and refactored it to v1.0 (SQLite by default) |
 | Spec | [**SDTM Spec Forge**](https://github.com/hakupao/sdtm-spec-forge) | Rust CLI that writes dataset-spec workbooks against SDTMIG v3.4 and CDISC terminology |
-| Knowledge | [**SDTM Pedia**](https://github.com/hakupao/sdtm-pedia) + [**sdtm-rag**](https://github.com/hakupao/sdtm-rag) | A multilingual knowledge base and source-grounded Q&A for CDISC SDTM. The CDISC SDTM documentation is extensive and published in English only. SDTM Pedia structures it into a navigable knowledge base; sdtm-rag answers questions in the language in which they are asked, and every answer lists the knowledge-base sources it retrieved, each linked to the corresponding file. Coverage: 293 Markdown files · 63 domains · 37,939 CDISC terms · [Knowledge base](https://sdtm.bojiangz.com) · [Q&A](https://sdtm.bojiang.org) |
+| Knowledge | [**SDTM Pedia**](https://github.com/hakupao/sdtm-pedia) + [**sdtm-rag**](https://github.com/hakupao/sdtm-rag) | A multilingual knowledge base and source-grounded Q&A for CDISC SDTM. The CDISC SDTM documentation is extensive and published in English only. SDTM Pedia structures it into a navigable knowledge base; sdtm-rag answers questions in the language in which they are asked, and every answer lists the knowledge-base sources it retrieved, each linked to the corresponding file. Coverage: 293 Markdown files · 63 domains · 37,939 CDISC terms · retrieval evaluation: 99.2% source recall on 140 questions · [Knowledge base](https://sdtm.bojiangz.com) · [Q&A](https://sdtm.bojiang.org) |
 
 **Now building: ETLM** 🔒, a configuration-driven visual ETL platform for clinical data. A Rust workspace of 14 crates with a Tauri 2 + React desktop app; data prep, cleaning and terminology mapping work today, SDTM mapping and submission output come next.
 
@@ -49,9 +49,9 @@ I turn raw oncology study data into **CDISC SDTM** datasets and build the toolin
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://itlearn.bojiangz.com"><img src="assets/live/itlearn.jpg" alt="IT Passport Learning, today's study page"></a><br>
-      <b><a href="https://github.com/hakupao/it-passport-learning">IT Passport Learning</a></b><br>
-      <sub>Japan's IT Passport exam in JA / ZH / EN: 2,900 past questions, mock exams, a textbook and a glossary</sub>
+      <a href="https://cancerlens.bojiang.org/en/"><img src="assets/live/cancerlens.jpg" alt="CancerLens, a fictional trial on fully synthetic data"></a><br>
+      <b><a href="https://github.com/hakupao/cancerlens">CancerLens</a></b><br>
+      <sub>A fictional phase III colorectal cancer trial on fully synthetic data, carried from case report forms through CDASH, SDTM and ADaM to survival, response and adverse-event analyses, all in the browser. English, Japanese and Chinese.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://status.bojiang.org"><img src="assets/live/glassbox.jpg" alt="glassbox public snapshot"></a><br>
@@ -91,6 +91,7 @@ I turn raw oncology study data into **CDISC SDTM** datasets and build the toolin
 <summary><b>Beyond work</b></summary>
 <br>
 
+- [**IT Passport Learning**](https://itlearn.bojiangz.com) · [Source](https://github.com/hakupao/it-passport-learning)
 - [**Kana**](https://kana.bojiang.org): hiragana, katakana or romaji readings for long Japanese text, entirely in the browser
 - [**Hail**](https://hail.bojiangz.com): the life of a hailstone as a scrolling, animated story, in three languages
 - [**Shuttle Path**](https://shuttle-path.pages.dev): badminton coaching notes: technique articles and an illustrated lesson diary
